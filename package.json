@@ -1,0 +1,16 @@
+{
+  "name": "ried-backend",
+  "version": "1.0.0",
+  "description": "Backend for RIED app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.1.5",
+    "nodemailer": "^6.9.7"
+  }
+}
